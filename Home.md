@@ -16,6 +16,6 @@
 
 * Abdullah
 * Dai
-* Hank
+* [Hank](https://github.com/Sea-hank)
 * Tin
 * Ti
