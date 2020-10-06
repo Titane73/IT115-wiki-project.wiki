@@ -18,4 +18,4 @@
 * Dai
 * [Hank](https://github.com/Sea-hank)
 * Tin
-* Ti
+* [Ti](https://github.com/Titane73)
