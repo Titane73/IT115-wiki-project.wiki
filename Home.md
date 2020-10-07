@@ -17,5 +17,5 @@
 * Abdullah
 * Dai
 * [Hank](https://github.com/Sea-hank)
-* Tin
+* [Tin](https://github.com/tinpham5614)
 * [Ti](https://github.com/Titane73)
