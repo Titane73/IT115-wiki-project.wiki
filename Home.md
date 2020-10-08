@@ -15,7 +15,7 @@
 ## Contributors:
 
 * Abdullah
-* Dai
+* [Dai](https://github.com/ngocdai94)
 * [Hank](https://github.com/Sea-hank)
 * [Tin](https://github.com/tinpham5614)
 * [Ti](https://github.com/Titane73)
