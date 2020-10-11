@@ -26,3 +26,5 @@
 
 ### Picture for windows 2.X version
 ![windows2.x](https://1.bp.blogspot.com/-cKnWcDo-CMU/WFcuOGUrucI/AAAAAAAABgE/VM9MYVWc-_w2cOFuUp12WZwdFBtwbqr5wCLcB/s1600/win21.gif)
+
+[HOME PAGE](https://github.com/Titane73/IT115-wiki-project/wiki)
