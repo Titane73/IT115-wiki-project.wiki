@@ -8,7 +8,7 @@
 
 ### Windows 3.0 to 3.11
 
-### Windows NT3.51 to NT4.0| 
+### Windows NT3.51 to NT4.0
 
 ### Windows 98 to ME
 
