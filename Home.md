@@ -1,8 +1,8 @@
 # **Welcome to the IT115 Wiki Project**
 
-## Table of Contents
+## **Table of Contents**
 
-### Introduction
+### [Introduction](https://github.com/Titane73/IT115-wiki-project/wiki/Introduction)
 
 ### Windows 1.01 to 2.11
 
@@ -16,7 +16,7 @@
 
 
 
-## Contributors:
+# **_Contributors:_**
 
 * Abdullah Aljanabi
 * [Dai Nguyen](https://github.com/ngocdai94)
