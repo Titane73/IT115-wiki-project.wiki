@@ -16,8 +16,8 @@
 
 ## Contributors:
 
-* Abdullah
-* [Dai](https://github.com/ngocdai94)
-* [Hank](https://github.com/Sea-hank)
-* [Tin](https://github.com/tinpham5614)
-* [Ti](https://github.com/Titane73)
+* Abdullah Aljanabi
+* [Dai Nguyen](https://github.com/ngocdai94)
+* [Hank He](https://github.com/Sea-hank)
+* [Tin Pham](https://github.com/tinpham5614)
+* [Ti Hall](https://github.com/Titane73)
