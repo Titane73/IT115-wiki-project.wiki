@@ -1,6 +1,8 @@
-# **Welcome to the IT115-wiki-project wiki!**
+# **Welcome to the IT115 Wiki Project**
 
 ## Table of Contents
+
+### Introduction
 
 ### Windows 1.01 to 2.11
 
