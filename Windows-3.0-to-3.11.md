@@ -5,21 +5,21 @@ Contributed by Tin Pham
 
 The third major released of Microsoft Windows with Windows icons and applications like File Manager, Program Manager that is still being used today. Later updates expanded the software’s capabilities, which added multimedia support for sound recording and playback, and also support for CD-ROMS.
 
-Windows 3.0 is the first version of Windows to perform critically and commercially. Other features were the improved multitasking, customizability and the utilitarian management of computer memory.
+[Windows 3.0](https://microsoft.fandom.com/wiki/Windows_3.0) is the first version of Windows to perform critically and commercially. Other features were the improved multitasking, customizability and the utilitarian management of computer memory.
 Windows 3.0 sold 10 million copies in 1992.
 
 ![Windows_3 0_workspace](https://user-images.githubusercontent.com/72054441/95775285-fc176d00-0c76-11eb-9511-bb11b5cdd478.png)
 
-https://microsoft.fandom.com/wiki/Windows_3.0
+
 
 **Windows 3.1**
 
-Windows 3.1 is probably the earliest Windows most of us are familiar with, which was released on April 6, 1992. Window 3.1 was designed to have backward compatibility with older Windows platforms.
+[Windows 3.1](https://microsoft.fandom.com/wiki/Windows_3.1) is probably the earliest Windows most of us are familiar with, which was released on April 6, 1992. Window 3.1 was designed to have backward compatibility with older Windows platforms.
 On November 8, 1993, Windows 3.11 was released, which introduced problem corrections. On November 22, 1993 Windows 3.2, a version of Windows 3.11 in Simplified Chinese, was introduced.
 
 ![Win31](https://user-images.githubusercontent.com/72054441/95775622-9f688200-0c77-11eb-88f4-3a6981f6a58c.png)
 
-https://microsoft.fandom.com/wiki/Windows_3.1
+
 
 **Windows NT 3.1**
 
@@ -27,12 +27,11 @@ Codename: AXP/93
 
 Release Date: July 27, 1993
 
-The first Windows New Technology (NT) introduced. Windows NT 3.1 was a 32-bit operating system. Windows NT descended from the work Microsoft did while collaborating with IBM on OS/2 after the great split.
+The first Windows New Technology (NT) introduced. [Windows NT 3.1](https://winworldpc.com/product/windows-nt-3x/31) was a 32-bit operating system. Windows NT descended from the work Microsoft did while collaborating with IBM on OS/2 after the great split.
 
 ![57e5d49d0b12a0e774d45457681c451315550b467aed4981e83067dad61239ca](https://user-images.githubusercontent.com/72054441/95775778-dfc80000-0c77-11eb-99b9-5db4e2fad960.png)
 
 
-https://winworldpc.com/product/windows-nt-3x/31
 
 **Windows 3.11**
 
