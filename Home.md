@@ -6,8 +6,6 @@ For over thirty years Microsoft has been a top purveyor of the series of operati
 
 ## **Table of Contents**
 
-### [Introduction](https://github.com/Titane73/IT115-wiki-project/wiki/Introduction)
-
 ### [Windows 1.01 to 2.11](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-1.01-to-2.11)
 
 ### [Windows 3.0 to 3.11](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-3.0-to-3.11)
