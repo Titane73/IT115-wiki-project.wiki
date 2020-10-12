@@ -1,5 +1,3 @@
-IT115 GROUP5 YINGHENG HE(HANK)
-***
 ### Windows 1.01 (1985)
 
 Windows 1.01 is the first improved version of Windows1.0. Windows 1.0 was Microsoft's first attempt at a user graphical interface for a PC operating platform and the first version of Windows operating system released by Microsoft. It is based on the MS-DOS operating system. In fact, version 1.0 itself is not an operating system, but at most is a DOS-based application.
