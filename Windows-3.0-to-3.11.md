@@ -36,7 +36,7 @@ https://winworldpc.com/product/windows-nt-3x/31
 
 **Windows 3.11**
 
-Codename as Windows 3.1: Janus
+Codename as [Windows 3.1](https://microsoft.fandom.com/wiki/Windows_3.1#Windows_3.11): Janus
 
 Release Date: August 1993
 
@@ -45,11 +45,9 @@ Patch/bugfix release.
 For the first time, Windows-based PCs were network-aware and became an integral part of the emerging client/server computing evolution – Microsoft.
 The successor of Windows 3.10 was Windows 3.11 for Workgroups (WfW) with network abilities for use as a client in a network. The OS supports now beside Netbeui for the first time TCP/IP. WFW could combine up to 25 computers in a working group.
 
+[Additional Information on Win3.11](https://www.operating-system.org/betriebssystem/_english/bs-win311.htm)
+
 ![win311-scr-05](https://user-images.githubusercontent.com/72054441/95775876-19007000-0c78-11eb-9bb6-0839d8732505.gif)
-
-https://www.operating-system.org/betriebssystem/_english/bs-win311.htm
-
-https://microsoft.fandom.com/wiki/Windows_3.1#Windows_3.11
 
 
 
