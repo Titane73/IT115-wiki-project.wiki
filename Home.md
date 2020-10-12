@@ -1,6 +1,8 @@
 ## Welcome to G-Five's IT115 Wiki Project
-# **The Evolution of Microsoft Windows**
-**A Brief Overview**
+# **An Abridged Evolution of MS Windows**
+
+
+For over thirty years Microsoft has been a top purveyor of the series of operating systems called Windows.  This wiki is a brief and succinct synapsis of the Windows OS's over the years.  
 
 ## **Table of Contents**
 
