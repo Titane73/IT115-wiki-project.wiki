@@ -1,0 +1,31 @@
+IT115 GROUP5 YINGHENG HE(HANK)
+***
+### 1. Windows 1.01 (1985)
+1. Windows 1.01 is the first improved version of Windows1.0. Windows 1.0 was Microsoft's first attempt at a user graphical interface for a PC operating platform and the first version of Windows operating system released by Microsoft. It is based on the MS-DOS operating system. In fact, version 1.0 itself is not an operating system, but at most is a DOS-based application.
+
+1. In this system, the role of the mouse gets special attention, users can click the mouse to complete most of the operation. Windows 1.0 came with some simple applications, including calendar, notepad, calculator, and more. Another notable feature of Windows 1.0 is that it allows users to execute multiple programs simultaneously and switch between them, which is unthinkable for DOS.
+
+### 2. Windows 1.03 (1986)
+1. Version 1.03 was released after a couple months of last version 1.02 in the same year. It is a little upgraded from version 1.02. It features additional device drivers, an improved SDK and updated Control Panel, Reversi, Write, and Paint to 1.03, the rest is 1.02
+
+### Picture for windows 1.X version
+![windows1.0](https://toastytech.com/guis/win101executive.png)
+
+### 3. Windows 2.03 (1987)
+1. Windows 2.0 is a 16-bit operating environment from Microsoft released on December 9, 1987, and its superseded Windows 1.X. Compare to windows 1.X, Windows2.03 had these new features:
+> 1. Overlapping windows (Windows 1.x could only tile windows)
+> 1. Better keyboard shortcuts
+> 1. Improved shell design
+> 1. VGA graphic support
+> 1. EMS memory support
+> 1. first Windows to have minimization and maximization
+> 1. The first Windows versions of Microsoft Word and Microsoft Excel ran on Windows 2.0.
+### 4. Windows 2.11(Windows/286 & Windows/386) (1989)
+1. Windows/286 2.11 is an RTM build of Windows 2.x. It includes minor changes to memory management, adds support for AppleTalk, and updates the printing stack.
+
+1. Windows/386 was much more advanced than its 286 sibling. It introduced a protected mode kernel, above which the GUI and applications run as a virtual 8086 mode task.
+
+### Picture for windows 2.X version
+![windows2.x](https://1.bp.blogspot.com/-cKnWcDo-CMU/WFcuOGUrucI/AAAAAAAABgE/VM9MYVWc-_w2cOFuUp12WZwdFBtwbqr5wCLcB/s1600/win21.gif)
+
+[HOME PAGE](https://github.com/Titane73/IT115-wiki-project/wiki)
