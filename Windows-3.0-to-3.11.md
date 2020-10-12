@@ -1,4 +1,5 @@
 **Windows 3.0 (1990)**
+
 The third major released of Microsoft Windows with Windows icons and applications like File Manager, Program Manager that is still being used today. Later updates expanded the software’s capabilities, which added multimedia support for sound recording and playback, and also support for CD-ROMS.
 
 Windows 3.0 is the first version of Windows to perform critically and commercially. Other features were the improved multitasking, customizability and the utilitarian management of computer memory.
@@ -9,6 +10,7 @@ Windows 3.0 sold 10 million copies in 1992.
 https://microsoft.fandom.com/wiki/Windows_3.0
 
 **Windows 3.1 (1992)**
+
 Windows 3.1 is probably the earliest Windows most of us are familiar with, which was released on April 6, 1992. Window 3.1 was designed to have backward compatibility with older Windows platforms.
 On November 8, 1993, Windows 3.11 was released, which introduced problem corrections. On November 22, 1993 Windows 3.2, a version of Windows 3.11 in Simplified Chinese, was introduced.
 
@@ -17,6 +19,7 @@ On November 8, 1993, Windows 3.11 was released, which introduced problem correct
 https://microsoft.fandom.com/wiki/Windows_3.1
 
 **Windows NT 3.1 (1993)**
+
 Codename: AXP/93
 
 Release Date: July 27, 1993
@@ -29,6 +32,7 @@ The first Windows New Technology (NT) introduced. Windows NT 3.1 was a 32-bit op
 https://winworldpc.com/product/windows-nt-3x/31
 
 **Windows 3.11 (1993)**
+
 Codename as Windows 3.1: Janus
 
 Release Date: August 1993
