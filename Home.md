@@ -2,7 +2,7 @@
 # **An Abridged Evolution of MS Windows**
 
 
-For over thirty years Microsoft has been a top purveyor of the series of operating systems called Windows.  This wiki is a brief and succinct synapsis of the Windows OS's over the years.  
+Microsoft is the purveyor of the operating systems called Windows, and has been for over thirty years.  After successfully creating an interpreter/simulator for MITS, Bill Gates and Paul Allen started Microsoft (short for MICRO-computer SOFTware) in 1975. Microsoft entered the OS game in 1980 with their own version of Unix called Xenix. However, it was the contract with IBM that lead to the creation of MS-DOS that would make Microsoft a power house. Five years later the era of Windows would begin. This wiki is a brief synapsis of the Windows OS's through the years.  
 
 ## **Table of Contents**
 
