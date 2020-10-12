@@ -1,3 +1,6 @@
+Contributed by Tin Pham
+***
+
 **Windows 3.0 (1990)**
 
 The third major released of Microsoft Windows with Windows icons and applications like File Manager, Program Manager that is still being used today. Later updates expanded the software’s capabilities, which added multimedia support for sound recording and playback, and also support for CD-ROMS.
