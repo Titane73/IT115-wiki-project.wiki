@@ -19,9 +19,9 @@ Windows Server 2003 Minimum Specifications:
 Windows Vista was released in 2006 as a part of the Windows NT family of operating systems. Microsoft made a lot of improvements in Windows Vista version such as enhancing graphical interface, improve Windows security, and fixing a lot of Windows bug, especially Blue Screen of Death.
 
 Windows Vista Minimum Specifications:
-*CPU: 1 GHz
-*RAM: 1 GB
-*Free Space: 15 GB for OS Partition
+* CPU: 1 GHz
+* RAM: 1 GB
+* Free Space: 15 GB for OS Partition
 
 Although Windows Vista was a great Windows version releasing in 2006, Microsoft received a lot of criticism about this version such as expensive version price, and unreliable due to Blue Screen of Death.
 
@@ -30,14 +30,14 @@ After receiving a lot of criticism from Windows Vista in 2006, Windows had been 
 Since Windows 7 was very reliable, a lot of users and companies had been keeping using Windows 7 for many years up until Windows released Windows 10, and it did not support Windows 7 anymore.
 
 Windows 7 Minimum Specifications:
-*CPU: 1 GHz
-*RAM: 1 GB
-*Free Space: 20 GB for OS Partition
+* CPU: 1 GHz
+* RAM: 1 GB
+* Free Space: 20 GB for OS Partition
  
 ***Windows 10 (2015)***
 Windows 10 is the latest Windows Version releasing in 2015 by Microsoft up until now. Microsoft said that they will keep Windows 10 as a final name for their Windows Operating System, and they will keep improving the Windows 10 OS. Windows 10 is also a part of its Windows NT family of operating systems. There are a lot of improvements in Windows 10 such as introducing light and dark mode for daylight and night usage, has virtual assistant which is Cortana, has an option to pause update or update Windows outside of active hours, enhance security with Microsoft account, Windows Outlook and Mail improvements, etc.
 
 Windows 10 Minimum Specifications:
-*CPU: 1 GHz
-*RAM: 1 GB
-*Free Space: 32 GB for OS Partition
+* CPU: 1 GHz
+* RAM: 1 GB
+* Free Space: 32 GB for OS Partition
