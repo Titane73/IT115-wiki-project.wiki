@@ -9,7 +9,7 @@ In this system, the role of the mouse gets special attention, users can click th
 **Windows 1.03 (1986)**
 Version 1.03 was released after a couple months of last version 1.02 in the same year. It is a little upgraded from version 1.02. It features additional device drivers, an improved SDK and updated Control Panel, Reversi, Write, and Paint to 1.03, the rest is 1.02
 
-### Picture for windows 1.X version
+### Windows 1.X version
 ![windows1.0](https://toastytech.com/guis/win101executive.png)
 
 **Windows 2.03 (1987)**
@@ -33,7 +33,7 @@ Windows/286 2.11 is an RTM build of Windows 2.x. It includes minor changes to me
 
 Windows/386 was much more advanced than its 286 sibling. It introduced a protected mode kernel, above which the GUI and applications run as a virtual 8086 mode task.
 
-### Picture for windows 2.X version
+### Windows 2.X version
 ![windows2.x](https://1.bp.blogspot.com/-cKnWcDo-CMU/WFcuOGUrucI/AAAAAAAABgE/VM9MYVWc-_w2cOFuUp12WZwdFBtwbqr5wCLcB/s1600/win21.gif)
 
 [HOME PAGE](https://github.com/Titane73/IT115-wiki-project/wiki)
