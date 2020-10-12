@@ -19,6 +19,7 @@ For over thirty years Microsoft has been a top purveyor of the series of operati
 
 
 # **_Contributors:_**
+And the link to their GitHub.
 
 * Abdullah Aljanabi
 * [Dai Nguyen](https://github.com/ngocdai94)
