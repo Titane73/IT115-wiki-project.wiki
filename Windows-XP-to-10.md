@@ -21,7 +21,7 @@ Windows Server 2003 Minimum Specifications:
 *RAM: 512 MB
 *Free Space: 1.5 GB
  
-**Windows Vista (2006)**
+**Windows Vista**
 
 Windows Vista was released in 2006 as a part of the Windows NT family of operating systems. Microsoft made a lot of improvements in Windows Vista version such as enhancing graphical interface, improve Windows security, and fixing a lot of Windows bug, especially Blue Screen of Death.
 
