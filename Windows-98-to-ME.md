@@ -1,3 +1,6 @@
+Contributed by Ti Hall
+***
+
 **Windows 98**
 
 Windows 98 (Win98) was the follow up for Windows 95, initially called it’s codename “Memphis”. Even with legal issues over Internet Explorer 4.0, Win98 was released to the public in June 1998. This version saw the advent of the internet, and included web integration.  Win98 enhanced hardware support by introducing [Window Driver Model](https://docs.microsoft.com/en-us/windows-hardware/drivers/kernel/introduction-to-wdm),  featuring more robust USB support, enhancements for audio applications, and broader support for IDE and drive controllers. Enhanced networking allowed for better performance with high-speed bandwidths.  Support ended in June 2004.
