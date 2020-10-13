@@ -10,7 +10,7 @@ For over thirty years [Microsoft](https://www.microsoft.com) has been the purvey
 
 ### [Windows 3.0 to 3.11](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-3.0-to-3.11)
 
-### [Windows NT 3.51 to 4.0](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-NT3.51-to-NT4.0)
+### [Windows NT 3.51 to 4.0](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-NT-3.51-to-4.0)
 
 ### [Windows 98 to ME](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-98-to-ME)
 
