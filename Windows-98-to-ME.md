@@ -20,4 +20,4 @@ Win2000 introduced many features including [Windows Script Host 2.0](#), [Active
 
 Released seven months after Windows 2000 in September 2000, Windows ME (WinME) was specifically designed for home users. It sported an updated user interface utilizing features such as customizable menus and toolbars inherited from Win2000.  While WinME contained many of the improvements of Win2000, it was not received well by the public, nicknamed by [PCWorld](https://www.pcworld.com) as “Windows Mistake Edition”.  Many users opted to stay with Win98 or switch to Win2000.  WinME was replaced only a year later by Windows XP.  Support for Windows ME ended in July 2006.
 
-[Home Page](https://github.com/Titane73/IT115-wiki-project/wiki)
+[Previous Topic](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-NT-3.51-to-4.0)     ---     [HOME PAGE](https://github.com/Titane73/IT115-wiki-project/wiki)     ---    [Next Topic](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-XP-to-10)
