@@ -52,4 +52,4 @@ The successor of Windows 3.10 was Windows 3.11 for Workgroups (WfW) with network
 
 
 
-[Home Page](https://github.com/Titane73/IT115-wiki-project/wiki)
+[Previous Topic](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-1.01-to-2.11)     ---     [HOME PAGE](https://github.com/Titane73/IT115-wiki-project/wiki)     ---    [Next Topic](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-3.0-to-3.11)
