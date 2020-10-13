@@ -51,3 +51,5 @@ Windows 10 Minimum Specifications:
 * CPU: 1 GHz
 * RAM: 1 GB
 * Free Space: 32 GB for OS Partition
+
+[Previous Topic](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-98-to-ME)     ---     [HOME PAGE](https://github.com/Titane73/IT115-wiki-project/wiki)     ---    Next Topic
