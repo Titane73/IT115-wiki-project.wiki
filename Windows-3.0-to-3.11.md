@@ -29,6 +29,8 @@ Release Date: July 27, 1993
 
 The first Windows New Technology (NT) introduced. [Windows NT 3.1](https://winworldpc.com/product/windows-nt-3x/31) was a 32-bit operating system. Windows NT descended from the work Microsoft did while collaborating with IBM on OS/2 after the great split.
 
+Windows NT 3.1 was available in two editions: Windows NT 3.1 for workstations, and Windows NT 3.1 Advanced Server for servers. When these premiered, their sales were limited by high system requirements, and a general lack of 32-bit applications to take advantage of the OS's data processing capabilities.
+
 ![57e5d49d0b12a0e774d45457681c451315550b467aed4981e83067dad61239ca](https://user-images.githubusercontent.com/72054441/95775778-dfc80000-0c77-11eb-99b9-5db4e2fad960.png)
 
 
