@@ -2,7 +2,7 @@
 # **An Abridged Evolution of MS [Windows](https://blogs.windows.com/)**
 
 
-[Microsoft](https://www.microsoft.com) is the purveyor of the operating system named Windows, and has been for over thirty years.  After successfully creating an interpreter/simulator for MITS, [Bill Gates](https://www.gatesnotes.com/) and [Paul Allen](https://www.paulallen.com/) started Microsoft (short for MICRO-computer SOFTware) in 1975. Microsoft entered the OS game in 1980 with their own version of Unix called [Xenix](https://microsoft.fandom.com/wiki/Xenix). However, it was the contract with IBM that lead to the creation of [MS-DOS](https://microsoft.fandom.com/wiki/MS-DOS) that would make Microsoft a power house. Five years later the era of Windows would begin. This wiki is a brief synapsis of the Windows OS's through the years.  
+For over thirty years [Microsoft](https://www.microsoft.com) has been the purveyor of the Windows series of operating systems.  [Bill Gates](https://www.gatesnotes.com/) and [Paul Allen](https://www.paulallen.com/) started Microsoft (short for MICRO-computer SOFTware) in 1975. Microsoft entered the OS game in 1980 with their own version of Unix called [Xenix](https://microsoft.fandom.com/wiki/Xenix). However, it was the contract with IBM that lead to the creation of [MS-DOS](https://microsoft.fandom.com/wiki/MS-DOS) that would make Microsoft a power house. Five years later the era of Windows would begin. This wiki is a brief synapsis of the Windows OS's through the years.  
 
 ## **Table of Contents**
 
