@@ -1,4 +1,4 @@
-Contributed by Hank He
+Contributed by YINGHENG He (HANK)
 ***
 **Windows 1.01**
 
