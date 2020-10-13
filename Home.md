@@ -21,7 +21,7 @@ For over thirty years [Microsoft](https://www.microsoft.com) has been the purvey
 # **_Contributors:_**
 And the link to their GitHub.
 
-* [Abdullah Aljanabi](https://github.com/aaljanabi)
+* [Abdullah Aljanabi](https://github.com/aljanabi-ab)
 * [Dai Nguyen](https://github.com/ngocdai94)
 * [Hank He](https://github.com/Sea-hank)
 * [Tin Pham](https://github.com/tinpham5614)
