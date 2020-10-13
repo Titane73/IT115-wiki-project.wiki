@@ -39,4 +39,4 @@ Windows/386 was much more advanced than its 286 sibling. It introduced a protect
 ### Windows 2.X version
 ![windows2.x](https://1.bp.blogspot.com/-cKnWcDo-CMU/WFcuOGUrucI/AAAAAAAABgE/VM9MYVWc-_w2cOFuUp12WZwdFBtwbqr5wCLcB/s1600/win21.gif)
 
-[HOME PAGE](https://github.com/Titane73/IT115-wiki-project/wiki)
+Previous Topic     ---     [HOME PAGE](https://github.com/Titane73/IT115-wiki-project/wiki)     ---    [Next Topic](https://github.com/Titane73/IT115-wiki-project/wiki/Windows-3.0-to-3.11)
