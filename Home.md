@@ -1,4 +1,4 @@
-## Welcome to G-Five's IT115 Wiki Project
+## Welcome to Group Five's IT115 Wiki Project
 # **An Abridged Evolution of MS [Windows](https://blogs.windows.com/)**
 
 
