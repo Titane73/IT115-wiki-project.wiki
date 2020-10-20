@@ -1,4 +1,4 @@
-Contributed by ABDULLAH A ALJANABI
+Contributed by Abdullah A Aljanabi
 
 ## Windows NT 3.51
 Windows NT 3.51 is the predecessor of Windows 4.0 it is the last of the Windows NT Family. The operating system was released to power the IBM PowerPC.
